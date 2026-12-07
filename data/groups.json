@@ -1,5 +1,24 @@
 [
   {
+    "id": "defi-liquidity-providing-dex-arbitrage-hub-reddit-14",
+    "title": "r/MakerDAO DAI Governance",
+    "platform": "Reddit",
+    "category": "Stablecoin Protocol",
+    "memberCount": "40,000+ members",
+    "description": "Endgame architecture, real-world asset collateralization, and DAI savings rate (DSR) yield.",
+    "joinUrl": "https://www.reddit.com/r/MakerDAO/",
+    "tags": [
+      "makerdao",
+      "dai",
+      "rwa",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "id": "defi-liquidity-providing-dex-arbitrage-hub-reddit-13",
     "title": "r/Compound Money Markets",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -834,24 +853,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "defi-liquidity-providing-dex-arbitrage-hub-reddit-14",
-    "title": "r/MakerDAO DAI Governance",
-    "platform": "Reddit",
-    "category": "Stablecoin Protocol",
-    "memberCount": "40,000+ members",
-    "description": "Endgame architecture, real-world asset collateralization, and DAI savings rate (DSR) yield.",
-    "joinUrl": "https://www.reddit.com/r/MakerDAO/",
-    "tags": [
-      "makerdao",
-      "dai",
-      "rwa",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "defi-liquidity-providing-dex-arbitrage-hub-reddit-15",
