@@ -1,5 +1,23 @@
 [
   {
+    "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-16",
+    "title": "Uniswap Official Discord",
+    "platform": "Discord",
+    "category": "AMM & Liquidity",
+    "memberCount": "135,000+ members",
+    "description": "Official community Discord for Uniswap protocol engineers, liquidity providers, and grant recipients.",
+    "joinUrl": "https://discord.gg/uniswap",
+    "tags": [
+      "uniswap",
+      "amm",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "defi-liquidity-providing-dex-arbitrage-hub-reddit-15",
     "title": "r/LidoFinance Liquid Staking",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -872,23 +890,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-16",
-    "title": "Uniswap Official Discord",
-    "platform": "Discord",
-    "category": "AMM & Liquidity",
-    "memberCount": "135,000+ members",
-    "description": "Official community Discord for Uniswap protocol engineers, liquidity providers, and grant recipients.",
-    "joinUrl": "https://discord.gg/uniswap",
-    "tags": [
-      "uniswap",
-      "amm",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-17",
