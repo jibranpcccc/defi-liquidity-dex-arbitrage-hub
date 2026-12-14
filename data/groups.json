@@ -1,5 +1,23 @@
 [
   {
+    "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-18",
+    "title": "Curve Finance Community Discord",
+    "platform": "Discord",
+    "category": "Stable AMM",
+    "memberCount": "48,000+ members",
+    "description": "Technical support, veCRV voting discussions, and algorithmic pool performance telemetry.",
+    "joinUrl": "https://discord.gg/curvefinance",
+    "tags": [
+      "curve",
+      "defi",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-17",
     "title": "Aave Community Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -908,23 +926,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-18",
-    "title": "Curve Finance Community Discord",
-    "platform": "Discord",
-    "category": "Stable AMM",
-    "memberCount": "48,000+ members",
-    "description": "Technical support, veCRV voting discussions, and algorithmic pool performance telemetry.",
-    "joinUrl": "https://discord.gg/curvefinance",
-    "tags": [
-      "curve",
-      "defi",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-19",
