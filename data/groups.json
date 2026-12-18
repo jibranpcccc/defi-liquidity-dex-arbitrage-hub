@@ -1,5 +1,23 @@
 [
   {
+    "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-19",
+    "title": "Lido Finance Governance Discord",
+    "platform": "Discord",
+    "category": "Liquid Staking",
+    "memberCount": "41,000+ members",
+    "description": "Node operator consortium and research hub for liquid staking derivatives on Ethereum.",
+    "joinUrl": "https://discord.gg/lido",
+    "tags": [
+      "lido",
+      "staking",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-18",
     "title": "Curve Finance Community Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -926,23 +944,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-19",
-    "title": "Lido Finance Governance Discord",
-    "platform": "Discord",
-    "category": "Liquid Staking",
-    "memberCount": "41,000+ members",
-    "description": "Node operator consortium and research hub for liquid staking derivatives on Ethereum.",
-    "joinUrl": "https://discord.gg/lido",
-    "tags": [
-      "lido",
-      "staking",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-20",
