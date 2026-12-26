@@ -1,5 +1,23 @@
 [
   {
+    "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-22",
+    "title": "Optimism Collective Discord",
+    "platform": "Discord",
+    "category": "L2 Scaling",
+    "memberCount": "140,000+ members",
+    "description": "Governance delegates, OP chain deployers, and public goods funding channels.",
+    "joinUrl": "https://discord.gg/optimism",
+    "tags": [
+      "optimism",
+      "op",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-26"
+  },
+  {
     "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-21",
     "title": "Arbitrum Builders Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-22"
   },
   {
@@ -980,23 +998,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-22",
-    "title": "Optimism Collective Discord",
-    "platform": "Discord",
-    "category": "L2 Scaling",
-    "memberCount": "140,000+ members",
-    "description": "Governance delegates, OP chain deployers, and public goods funding channels.",
-    "joinUrl": "https://discord.gg/optimism",
-    "tags": [
-      "optimism",
-      "op",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "defi-liquidity-providing-dex-arbitrage-hub-discord-23",
