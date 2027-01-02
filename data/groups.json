@@ -1,5 +1,23 @@
 [
   {
+    "id": "defi-liquidity-providing-dex-arbitrage-hub-telegram-26",
+    "title": "Uniswap Protocol Updates",
+    "platform": "Telegram",
+    "category": "DEX Updates",
+    "memberCount": "42,000+ members",
+    "description": "Automated notification channel for new pool deployments and protocol fee governance votes.",
+    "joinUrl": "https://t.me/uniswap",
+    "tags": [
+      "uniswap",
+      "dex",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "defi-liquidity-providing-dex-arbitrage-hub-telegram-25",
     "title": "Ethereum Research Broadcast",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1052,23 +1070,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "defi-liquidity-providing-dex-arbitrage-hub-telegram-26",
-    "title": "Uniswap Protocol Updates",
-    "platform": "Telegram",
-    "category": "DEX Updates",
-    "memberCount": "42,000+ members",
-    "description": "Automated notification channel for new pool deployments and protocol fee governance votes.",
-    "joinUrl": "https://t.me/uniswap",
-    "tags": [
-      "uniswap",
-      "dex",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "defi-liquidity-providing-dex-arbitrage-hub-telegram-27",
